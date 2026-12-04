@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing & linting
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Dashboard build & dependencies inside src/dashboard
+src/dashboard/node_modules/
+src/dashboard/dist/
+src/dashboard/.vite/
+*.tsbuildinfo
+
+# Local generated outputs
+reports/
+*.log
+.env
+.DS_Store
+Thumbs.db
